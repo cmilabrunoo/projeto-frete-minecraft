@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚚 Calculador de Frete Minecraft</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1 class="title">🚚 Calculador de Frete Minecraft</h1>
+            <p class="subtitle">Calcule o custo de entrega para suas aventuras!</p>
+            <div class="stats">
+                <span class="stat">💎 Esmeraldas</span>
+                <span class="stat">⚡ Velocidade</span>
+                <span class="stat">📦 Entregas</span>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <!-- Coluna 1: Formulário -->
+            <div class="form-column">
+                <div class="form-container minecraft-border">
+                    <h2 class="form-title">📏 Calcular Frete da Entrega</h2>
+                    
+                    <!-- Campo Distância -->
+                    <div class="input-group">
+                        <label class="input-label">Distância (km)</label>
+                        <input 
+                            type="number" 
+                            id="distanceInput"
+                            class="minecraft-input"
+                            placeholder="Digite a distância em km"
+                            min="1"
+                            max="10000"
+                        >
+                    </div>
+
+                    <!-- Seção Transporte -->
+                    <div class="transport-section">
+                        <label class="input-label">Transporte</label>
+                        <div class="transport-grid" id="transportOptions">
+                            <!-- As opções serão geradas via JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Botão Calcular -->
+                    <button id="calculateBtn" class="calculate-button">
+                        ⚡ Calcular Frete
+                    </button>
+
+                    <div class="info-text">
+                        <p>💡 O frete é calculado baseado na distância e tipo de transporte</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coluna 2: Resultado -->
+            <div class="result-column">
+                <div id="resultContainer" class="result-container minecraft-border">
+                    <div class="waiting-result">
+                        <div class="waiting-icon">📦</div>
+                        <h3 class="waiting-title">Aguardando cálculo</h3>
+                        <p class="waiting-text">Preencha a distância e selecione um transporte</p>
+                    </div>
+                </div>
+
+                <!-- Stats Minecraft -->
+                <div class="stats-container minecraft-border">
+                    <h4 class="stats-title">ℹ️ Informações</h4>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span>🗺️ Bioma atual:</span>
+                            <span>Planalto</span>
+                        </div>
+                        <div class="stat-item">
+                            <span>⚡ Velocidade:</span>
+                            <span>Normal</span>
+                        </div>
+                        <div class="stat-item">
+                            <span>🎯 Dificuldade:</span>
+                            <span>Pacífico</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>🚚 Minecraft Frete - Sistema de Entregas Camila</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
